@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Emergency Hotline</title>
+    <link rel="stylesheet" href="./style.css" />
     <!-- Tailwind and DaisyUI cdn -->
     <link
       href="https://cdn.jsdelivr.net/npm/daisyui@5"
@@ -20,6 +21,45 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <!-- Google Font cdn-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body></body>
+  <body class="inter-normal">
+    <div
+      class="nav-container flex justify-between items-center p-6 border-3 border-green-700"
+    >
+      <div class="flex justify-center items-center">
+        <img src="./assets/logo.png" alt="BD icon" class="w-[50px] h-[50px]" />
+        <h2 class="text-[#006747] ml-3 font-bold">Emergency <br />Service</h2>
+      </div>
+      <div class="flex justify-center items-center">
+        <div class="bg-[#41ff6b1a] rounded-3xl py-2 px-4 mr-2 flex">
+          <span id="heart-count" class="mr-2">0</span>
+          <img
+            src="./assets/heart.png"
+            alt="heart icon"
+            class="w-[30px] h-[30px]"
+          />
+        </div>
+        <div class="bg-[#41ff6b1a] rounded-3xl py-2 px-4 flex">
+          <span id="coin-count" class="mr-2">100</span>
+          <img
+            src="./assets/coin.png"
+            alt="coin icon"
+            class="w-[25px] h-[25px]"
+          />
+        </div>
+
+        <div class="bg-[#00a63e] rounded-3xl py-2 px-4 flex">
+          <span id="copy-count" class="mr-2 text-white font-semibold">0</span>
+          <p class="text-white font-semibold">copy</p>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
