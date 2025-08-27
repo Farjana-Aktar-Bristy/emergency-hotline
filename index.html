@@ -31,64 +31,80 @@
   </head>
   <body class="inter-normal">
     <!-- Navbar Section -->
-    <div class="nav-container flex justify-between items-center p-6">
+    <div
+      class="nav-container flex flex-col sm:flex-row justify-between items-center p-4 sm:p-6 gap-4 sm:gap-0"
+    >
       <div class="flex justify-center items-center">
-        <img src="./assets/logo.png" alt="BD icon" class="w-[50px] h-[50px]" />
-        <h2 class="text-[#006747] ml-3 font-bold">Emergency <br />Service</h2>
+        <img
+          src="./assets/logo.png"
+          alt="BD icon"
+          class="w-[40px] h-[40px] sm:w-[50px] sm:h-[50px]"
+        />
+        <h2 class="text-[#006747] ml-3 font-bold text-sm sm:text-base">
+          Emergency <br />Service
+        </h2>
       </div>
-      <div class="flex justify-center items-center">
-        <div class="bg-[#41ff6b1a] rounded-3xl py-2 px-4 mr-2 flex">
-          <span id="heart-count" class="mr-2">0</span>
+      <div class="flex justify-center items-center gap-2">
+        <div class="bg-[#41ff6b1a] rounded-3xl py-2 px-3 sm:px-4 flex">
+          <span id="heart-count" class="mr-2 text-sm sm:text-base">0</span>
           <img
             src="./assets/heart.png"
             alt="heart icon"
-            class="w-[30px] h-[30px]"
+            class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
           />
         </div>
-        <div class="bg-[#41ff6b1a] rounded-3xl py-2 px-4 flex">
-          <span id="coin-count" class="mr-2">100</span>
+        <div class="bg-[#41ff6b1a] rounded-3xl py-2 px-3 sm:px-4 flex">
+          <span id="coin-count" class="mr-2 text-sm sm:text-base">100</span>
           <img
             src="./assets/coin.png"
             alt="coin icon"
-            class="w-[25px] h-[25px]"
+            class="w-[20px] h-[20px] sm:w-[25px] sm:h-[25px]"
           />
         </div>
 
-        <div class="bg-[#00a63e] rounded-3xl py-2 px-4 flex">
-          <span id="copy-count" class="mr-2 text-white font-semibold">0</span>
-          <p class="text-white font-semibold">copy</p>
+        <div class="bg-[#00a63e] rounded-3xl py-2 px-3 sm:px-4 flex">
+          <span
+            id="copy-count"
+            class="mr-2 text-white font-semibold text-sm sm:text-base"
+            >0</span
+          >
+          <p class="text-white font-semibold text-sm sm:text-base">copy</p>
         </div>
       </div>
     </div>
 
     <!-- Hero Section -->
     <div
-      class="hero-section text-center py-4 bg-gradient-to-r from-[#013223FF] via-[#006747FF] to-[#013223FF]"
+      class="hero-section text-center py-4 px-4 bg-gradient-to-r from-[#013223FF] via-[#006747FF] to-[#013223FF]"
     >
       <img
         src="./assets/logo-dark.png"
         alt="BD logo"
-        class="h-[90px] w-[90px] mx-auto"
+        class="h-[70px] w-[70px] sm:h-[90px] sm:w-[90px] mx-auto"
       />
-      <h1 class="text-white font-bold text-2xl">Emergency Service Directory</h1>
-      <p class="text-white">
+      <h1 class="text-white font-bold text-xl sm:text-2xl mb-2">
+        Emergency Service Directory
+      </h1>
+      <p class="text-white text-sm sm:text-base px-2">
         Most of the emergeny numbers are included in the following list. We have
         tried our best to keep the contact details upto-date.
       </p>
     </div>
 
     <!-- Main Section -->
-    <div class="main-container bg-[#41ff6b1a] flex gap-6">
+    <div
+      class="main-container bg-[#41ff6b1a] flex flex-col lg:flex-row gap-6 p-1"
+    >
       <!-- Emergency Hotline Section -->
       <div
-        class="all-card-container w-3/4 m-8 grid grid-cols-3 gap-6 border-3 border-green-700"
+        class="all-card-container w-full lg:w-3/4 lg:m-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mt-3"
       >
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
             <img
               src="./assets/emergency.png"
               alt="emergency-icon"
-              class="w-[30px] h-[30px]"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
             />
             <img
               src="./assets/heart-dark.svg"
@@ -96,31 +112,40 @@
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">National Emergency Number</h3>
-            <p class="text-[#5c5c5c]">National Emergency</p>
-            <h3 class="emergency-number my-3 font-bold">999</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              National Emergency Number
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">National Emergency</p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              999
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >All</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
           </div>
         </div>
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
             <img
               src="./assets/police.png"
               alt="police"
-              class="w-[30px] h-[30px]"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
             />
             <img
               src="./assets/heart-dark.svg"
@@ -128,31 +153,40 @@
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">Police Helpline Number</h3>
-            <p class="text-[#5c5c5c]">Police</p>
-            <h3 class="emergency-number my-3 font-bold">999</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              Police Helpline Number
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">Police</p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              999
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >police</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
           </div>
         </div>
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
             <img
               src="./assets/fire-service.png"
               alt="icon"
-              class="w-[30px] h-[30px]"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
             />
             <img
               src="./assets/heart-dark.svg"
@@ -160,31 +194,40 @@
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">Fire Service Hotline Number</h3>
-            <p class="text-[#5c5c5c]">Fire Service</p>
-            <h3 class="emergency-number my-3 font-bold">999</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              Fire Service Hotline Number
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">Fire Service</p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              999
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >Fire</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
           </div>
         </div>
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
             <img
               src="./assets/ambulance.png"
               alt="icon"
-              class="w-[30px] h-[30px]"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
             />
             <img
               src="./assets/heart-dark.svg"
@@ -192,31 +235,40 @@
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">Ambulance Service Number</h3>
-            <p class="text-[#5c5c5c]">Ambulance</p>
-            <h3 class="emergency-number my-3 font-bold">1994-999999</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              Ambulance Service Number
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">Ambulance</p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              1994-999999
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >Health</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
           </div>
         </div>
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
             <img
               src="./assets/Women-Empowerment.jpg"
               alt="icon"
-              class="w-[30px] h-[30px]"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
             />
             <img
               src="./assets/heart-dark.svg"
@@ -224,31 +276,42 @@
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">Women & Child Helpline</h3>
-            <p class="text-[#5c5c5c]">Women & Child Helpline</p>
-            <h3 class="emergency-number my-3 font-bold">109</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              Women & Child Helpline
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">
+              Women & Child Helpline
+            </p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              109
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >Help</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
           </div>
         </div>
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
             <img
               src="./assets/Anti-Corruption.png"
               alt="icon"
-              class="w-[30px] h-[30px]"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
             />
             <img
               src="./assets/heart-dark.svg"
@@ -256,31 +319,40 @@
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">Anti-Corruption Helpline</h3>
-            <p class="text-[#5c5c5c]">Anti-Corruption</p>
-            <h3 class="emergency-number my-3 font-bold">106</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              Anti-Corruption Helpline
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">Anti-Corruption</p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              106
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >Govt.</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
           </div>
         </div>
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
             <img
               src="./assets/electricity.png"
               alt="icon"
-              class="w-[30px] h-[30px]"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
             />
             <img
               src="./assets/heart-dark.svg"
@@ -288,59 +360,81 @@
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">Electricity Helpline Number</h3>
-            <p class="text-[#5c5c5c]">Electricity Outage</p>
-            <h3 class="emergency-number my-3 font-bold">16216</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              Electricity Helpline Number
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">Electricity Outage</p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              16216
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >Electricity</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
           </div>
         </div>
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
-            <img src="./assets/brac.png" alt="icon" class="w-[30px] h-[30px]" />
+            <img
+              src="./assets/brac.png"
+              alt="icon"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
+            />
             <img
               src="./assets/heart-dark.svg"
               alt="heart-icon"
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">Brac Helpline Number</h3>
-            <p class="text-[#5c5c5c]">Brac</p>
-            <h3 class="emergency-number my-3 font-bold">16445</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              Brac Helpline Number
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">Brac</p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              16445
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >NGO.</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
           </div>
         </div>
-        <div class="card-container p-6 bg-white shadow-lg rounded-lg">
+        <div class="card-container p-4 sm:p-6 bg-white shadow-lg rounded-lg">
           <div class="img-container flex justify-between items-center">
             <img
               src="./assets/Bangladesh-Railway.png"
               alt="icon"
-              class="w-[30px] h-[30px]"
+              class="w-[25px] h-[25px] sm:w-[30px] sm:h-[30px]"
             />
             <img
               src="./assets/heart-dark.svg"
@@ -348,20 +442,29 @@
               class="card-heart-icon"
             />
           </div>
-          <div class="card-info my-5">
-            <h3 class="card-title font-bold">Bangladesh Railway Helpline</h3>
-            <p class="text-[#5c5c5c]">Bangladesh-Railway</p>
-            <h3 class="emergency-number my-3 font-bold">163</h3>
-            <span class="bg-[#f2f2f2] text-[#5c5c5c] px-3 py-2 rounded-2xl"
+          <div class="card-info my-4 sm:my-5">
+            <h3 class="card-title font-bold text-sm sm:text-base">
+              Bangladesh Railway Helpline
+            </h3>
+            <p class="text-[#5c5c5c] text-xs sm:text-sm">Bangladesh-Railway</p>
+            <h3
+              class="emergency-number my-2 sm:my-3 font-bold text-lg sm:text-xl"
+            >
+              163
+            </h3>
+            <span
+              class="bg-[#f2f2f2] text-[#5c5c5c] px-2 sm:px-3 py-1 sm:py-2 rounded-2xl text-xs sm:text-sm"
               >Travel</span
             >
           </div>
           <div class="card-btn-container flex gap-2">
-            <button class="btn card-copy-btn rounded-lg w-1/2">
+            <button
+              class="btn card-copy-btn rounded-lg w-1/2 text-xs sm:text-sm"
+            >
               <i class="fa-regular fa-copy"></i>Copy
             </button>
             <button
-              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2"
+              class="btn card-call-btn bg-[#00a63e] text-white rounded-lg w-1/2 text-xs sm:text-sm"
             >
               <i class="fa-solid fa-phone"></i>Call
             </button>
@@ -370,15 +473,17 @@
       </div>
       <!-- History Section -->
       <div
-        class="history-container w-1/4 my-8 mr-6 p-6 bg-white shadow-lg rounded-lg border-3 border-green-700"
+        class="history-container w-full lg:w-1/4 lg:my-8 lg:mr-6 p-4 sm:p-6 bg-white shadow-lg rounded-lg"
       >
         <div class="history-info flex justify-between items-center">
           <div class="history-info-left flex items-center">
             <i class="fa-regular fa-clock"></i>
-            <h4 class="font-semibold ml-2">Call History</h4>
+            <h4 class="font-semibold ml-2 text-sm sm:text-base">
+              Call History
+            </h4>
           </div>
           <button
-            class="btn bg-[#00a63e] text-white font-semibold rounded-3xl py-2 px-4"
+            class="btn bg-[#00a63e] text-white font-semibold rounded-3xl py-2 px-3 sm:px-4 text-xs sm:text-sm"
             id="clear-btn"
           >
             Clear
